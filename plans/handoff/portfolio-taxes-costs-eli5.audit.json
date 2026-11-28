@@ -860,7 +860,7 @@
     "render": "check_render.py 0 errors; desktop and 390px screenshots inspected (fa38/shots)",
     "card": "check_card.py 0 errors, 0 warnings; rendered fa38/shots/card.png",
     "coverage_review": "every inventory row located on page",
-    "artifact_sha256": "6f5c84c101907afa1de5e133344acfd44802adcab4b54839b30ff9ed0276c960",
+    "artifact_sha256": "2de127a11a4b7c2ac10b9c63f2385a8b9a96e29051c6a5e44f775410baff4ca0",
     "structural_lint": {
       "scope": "structural lint only; not semantic, numerical, visual or publication approval",
       "errors": [],
@@ -870,8 +870,8 @@
         "panels": 15,
         "notes": 2
       },
-      "artifact_sha256": "6f5c84c101907afa1de5e133344acfd44802adcab4b54839b30ff9ed0276c960",
-      "artifact_path": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/v38/explainers/portfolio-taxes-costs-eli5.html"
+      "artifact_sha256": "2de127a11a4b7c2ac10b9c63f2385a8b9a96e29051c6a5e44f775410baff4ca0",
+      "artifact_path": "/home/user/eli5-lab/explainers/portfolio-taxes-costs-eli5.html"
     }
   },
   "publication": {

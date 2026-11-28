@@ -555,7 +555,7 @@
     "screenshots": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/fa-bonus/shots",
     "coverage_review": "every inventory row mapped to a panel",
     "semantic_review": "margin labels fixed to 2 decimals; pledge label reworded to SEBI figure; verdict chip colours fixed; page locators verified against PDF page offsets",
-    "artifact_sha256": "baf35504429686110a65e865058c0b0b5a8c3007f476827cb1680982e6db31f9",
+    "artifact_sha256": "ef54e3c82392402a0136b43c14104450a9de48d30aafe00e9c229a30f6b58e65",
     "structural_lint": {
       "scope": "structural lint only; not semantic, numerical, visual or publication approval",
       "errors": [],
@@ -565,8 +565,8 @@
         "panels": 17,
         "notes": 2
       },
-      "artifact_sha256": "baf35504429686110a65e865058c0b0b5a8c3007f476827cb1680982e6db31f9",
-      "artifact_path": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/vb/explainers/satyam-decoded-eli5.html"
+      "artifact_sha256": "ef54e3c82392402a0136b43c14104450a9de48d30aafe00e9c229a30f6b58e65",
+      "artifact_path": "/home/user/eli5-lab/explainers/satyam-decoded-eli5.html"
     }
   },
   "publication": {

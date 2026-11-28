@@ -597,7 +597,7 @@
     ],
     "coverage_review": "every inventory row mapped to a panel; checked by reading the page",
     "semantic_review": "figures cross-checked against IAR text extraction and AGM; consistency with Parts 15, 24, 25, 26, 28 and Part 36 noted on page",
-    "artifact_sha256": "ab26da825633772ce9ecb8a8447948dcd3042eddf98ddbd67af1246db7668258",
+    "artifact_sha256": "9431c36037ce1c5639558959f5a5ac2b6967beac0c4cdad75c9259997fea16b0",
     "structural_lint": {
       "scope": "structural lint only; not semantic, numerical, visual or publication approval",
       "errors": [],
@@ -607,8 +607,8 @@
         "panels": 16,
         "notes": 1
       },
-      "artifact_sha256": "ab26da825633772ce9ecb8a8447948dcd3042eddf98ddbd67af1246db7668258",
-      "artifact_path": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/v37/explainers/one-company-start-to-finish-eli5.html"
+      "artifact_sha256": "9431c36037ce1c5639558959f5a5ac2b6967beac0c4cdad75c9259997fea16b0",
+      "artifact_path": "/home/user/eli5-lab/explainers/one-company-start-to-finish-eli5.html"
     }
   },
   "publication": {

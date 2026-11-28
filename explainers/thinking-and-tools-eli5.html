@@ -80,7 +80,7 @@
       <p class="lede">A model spends the same effort on every token it writes, so a hard question answered in one word gets almost no thought. This part shows the two ways around that: write the working out first, and hand jobs like arithmetic and search to real programs. Run both in a loop and you have an agent, with a new way to fail: small slips that add up over many steps.</p>
       <p class="source-note">A topic study built from the primary sources: the chain-of-thought (Wei and others, 2022), self-consistency (Wang and others, 2022), ReAct (Yao and others, 2022), Toolformer (Schick and others, 2023) and DeepSeek-R1 (2025) papers, OpenAI’s “Learning to reason with LLMs” (September 2024), METR’s time-horizon study, Anthropic’s chain-of-thought faithfulness study and “Building effective agents”, and Anthropic’s and OpenAI’s tool-use documentation as of November 2026; every number below was checked against them · <a href="https://arxiv.org/abs/2201.11903">Read the main source ↗</a></p>
       <div class="series-strip" data-series="top" role="navigation" aria-label="Series"></div>
-      <p>It builds on <a href="guess-the-next-word-eli5.html" data-series-link="guess-the-next-word-eli5">Part 2</a> (a model writes one token per lap, and never goes back) and <a href="the-transformer-eli5.html" data-series-link="the-transformer-eli5">Part 9</a> (each lap is one full pass through the model). It also leans on Part 13, “From autocomplete to assistant”, and Part 14, “Memory and the context window”. Facts carry a tag: <span class="tag">public</span> means a published paper, documentation or plain arithmetic, <span class="tag">example</span> means a made-up or rounded number used to show how something works, and <span class="tag np">not public</span> means the company has not said. <b>Go deeper</b> boxes are optional.</p>
+      <p>It builds on <a href="guess-the-next-word-eli5.html" data-series-link="guess-the-next-word-eli5">Part 2</a> (a model writes one token per lap, and never goes back) and <a href="the-transformer-eli5.html" data-series-link="the-transformer-eli5">Part 9</a> (each lap is one full pass through the model). It also leans on <a href="autocomplete-to-assistant-eli5.html" data-series-link="autocomplete-to-assistant-eli5">Part 13</a>, “From autocomplete to assistant”, and <a href="context-window-eli5.html" data-series-link="context-window-eli5">Part 14</a>, “Memory and the context window”. Facts carry a tag: <span class="tag">public</span> means a published paper, documentation or plain arithmetic, <span class="tag">example</span> means a made-up or rounded number used to show how something works, and <span class="tag np">not public</span> means the company has not said. <b>Go deeper</b> boxes are optional.</p>
       <div class="legend" aria-label="Colour key">
         <span><i style="background:#f5c76a"></i>text and tokens: words, working out</span>
         <span><i style="background:#76d5c1"></i>stored numbers: the model, the context</span>
@@ -131,7 +131,7 @@
       <figure>
         <svg id="gsmSvg" viewBox="0 0 800 330" role="img" aria-label="Bars of GSM8K accuracy for PaLM 8B, 62B and 540B: direct answers 4.9, 9.6 and 17.9 percent; with chain of thought 4.1, 29.9 and 56.9 percent; and 58.6 percent for 540B with a calculator."></svg>
       </figure>
-      <p>The biggest model went from 17.9% to 56.9%. The smallest got slightly worse: the paper calls chain of thought an ability that appears only at sufficient scale, since smaller models wrote “fluent but illogical” chains <span class="tag">public</span>. Part 11, “Scale: why bigger works”, has more on skills that appear with size. The purple bar is a first glimpse of tools: chapter 10.</p>
+      <p>The biggest model went from 17.9% to 56.9%. The smallest got slightly worse: the paper calls chain of thought an ability that appears only at sufficient scale, since smaller models wrote “fluent but illogical” chains <span class="tag">public</span>. <a href="why-bigger-works-eli5.html" data-series-link="why-bigger-works-eli5">Part 11</a>, “Scale: why bigger works”, has more on skills that appear with size. The purple bar is a first glimpse of tools: chapter 10.</p>
       <details class="trace"><summary>Go deeper: the other models in the paper</summary>
         <p>The same table has GPT-3 175B going from 15.6% to 46.9% and Codex from 19.7% to 63.1% on GSM8K <span class="tag">public</span>. The “+ calculator” rows run every equation in the written working through Python after the fact and paste the true result back in; for PaLM 540B that adds 1.7 points, to 58.6% <span class="tag">public</span>. DeepSeek’s R1 paper points out that a bare instruction, “Let’s think step by step”, with no examples at all, also triggers the habit (Kojima and others, 2022) <span class="tag">public</span>.</p>
       </details>
@@ -159,7 +159,7 @@
       <figure>
         <svg id="rlSvg" viewBox="0 0 800 320" role="img" aria-label="Four attempts at one problem with thinking of different lengths, two marked right and two wrong; right ones are reinforced. On the right, AIME accuracy rises from 15.6 percent before training to 77.9 percent after, and 86.7 percent with a vote."></svg>
       </figure>
-      <p>This is <b>reinforcement learning</b>: try, get scored, and nudge (Part 6) the numbers towards whatever scored well. Part 13 used the same idea with people’s preferences as the score; here a rule checks the answer. On AIME 2024, a hard US maths contest, R1-Zero rose from 15.6% to 77.9%, and 86.7% with a vote <span class="tag">public</span>.</p>
+      <p>This is <b>reinforcement learning</b>: try, get scored, and nudge (Part 6) the numbers towards whatever scored well. <a href="autocomplete-to-assistant-eli5.html" data-series-link="autocomplete-to-assistant-eli5">Part 13</a> used the same idea with people’s preferences as the score; here a rule checks the answer. On AIME 2024, a hard US maths contest, R1-Zero rose from 15.6% to 77.9%, and 86.7% with a vote <span class="tag">public</span>.</p>
     </section>
 
     <!-- 7 -->
@@ -260,7 +260,7 @@
     <section class="panel">
       <p class="kicker">The evidence</p>
       <h2>Looking it up stops the inventing</h2>
-      <p>The ReAct team read 50 failed answers from each method on HotpotQA, a test of questions that need two or more Wikipedia pages <span class="tag">public</span>. Thinking alone failed mostly by inventing facts, the subject of Part 15, “Why models make things up”. With a search tool in the loop, invented facts vanished from the failures:</p>
+      <p>The ReAct team read 50 failed answers from each method on HotpotQA, a test of questions that need two or more Wikipedia pages <span class="tag">public</span>. Thinking alone failed mostly by inventing facts, the subject of <a href="why-models-make-things-up-eli5.html" data-series-link="why-models-make-things-up-eli5">Part 15</a>, “Why models make things up”. With a search tool in the loop, invented facts vanished from the failures:</p>
       <figure>
         <svg id="failSvg" viewBox="0 0 800 260" role="img" aria-label="Two bars splitting 50 failures each: thinking alone, 56 percent invented facts, 16 percent reasoning errors, 28 percent unclear labels; with search, 0 percent invented facts, 47 percent reasoning errors, 23 percent unhelpful search results, 29 percent unclear labels."></svg>
       </figure>
@@ -338,7 +338,7 @@
       <figure>
         <svg id="ctxSvg" viewBox="0 0 800 320" role="img" aria-label="A staircase of 20 laps, each column the context read on that lap, growing by 5,000 tokens a lap; a dashed line marks an example context limit of 80,000 tokens, passed after lap 16."></svg>
       </figure>
-      <p>Twenty laps adding 5,000 tokens each read 1,050,000 tokens in all, and the last lap alone reads 100,000 <span class="tag">example</span>. Long runs also hit the context limit, the subject of Part 14, “Memory and the context window”. As of November 2026, Anthropic’s documentation offers compaction and context editing to summarise or drop old laps <span class="tag">public</span>.</p>
+      <p>Twenty laps adding 5,000 tokens each read 1,050,000 tokens in all, and the last lap alone reads 100,000 <span class="tag">example</span>. Long runs also hit the context limit, the subject of <a href="context-window-eli5.html" data-series-link="context-window-eli5">Part 14</a>, “Memory and the context window”. As of November 2026, Anthropic’s documentation offers compaction and context editing to summarise or drop old laps <span class="tag">public</span>.</p>
     </section>
 
     <!-- 21 -->
@@ -426,7 +426,7 @@
       <figure>
         <svg id="nextSvg" viewBox="0 0 800 220" role="img" aria-label="Two bars of arithmetic for one answer at 15 billion sums per token: about 11 trillion for 711 tokens and about 130 trillion for 8,793 tokens, all of it done on chips."></svg>
       </figure>
-      <p>All of it lands on chips. Part 17, “How chips are made”, back on the chip track, shows where those chips come from: silicon, light, and the factories the whole industry depends on.</p>
+      <p>All of it lands on chips. <a href="how-chips-are-made-eli5.html" data-series-link="how-chips-are-made-eli5">Part 17</a>, “How chips are made”, back on the chip track, shows where those chips come from: silicon, light, and the factories the whole industry depends on.</p>
     </section>
 
     <div class="series-strip" data-series="end" role="navigation" aria-label="Series"></div>
