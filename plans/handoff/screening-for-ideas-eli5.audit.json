@@ -5073,7 +5073,7 @@
     "screenshot_review": "all desktop and phone panels inspected; fixed lab chart readability on phone, table overflow, duplicated trap labels, missing parentheses",
     "coverage_review": "every inventory row found on page",
     "semantic_review": "done by author",
-    "artifact_sha256": "d302f5ec76a01a544e9e5daa80051f357278599275f16266322aa9b920f6975a",
+    "artifact_sha256": "834ff02c5cfc1ff028df1c96ee2b491078a682cc2ff64ae5553ba6fe4a61cb6f",
     "structural_lint": {
       "scope": "structural lint only; not semantic, numerical, visual or publication approval",
       "errors": [],
@@ -5083,8 +5083,8 @@
         "panels": 11,
         "notes": 1
       },
-      "artifact_sha256": "d302f5ec76a01a544e9e5daa80051f357278599275f16266322aa9b920f6975a",
-      "artifact_path": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/v36/explainers/screening-for-ideas-eli5.html"
+      "artifact_sha256": "834ff02c5cfc1ff028df1c96ee2b491078a682cc2ff64ae5553ba6fe4a61cb6f",
+      "artifact_path": "/home/user/eli5-lab/explainers/screening-for-ideas-eli5.html"
     }
   },
   "card": "/tmp/claude-0/-home-user-eli5-lab/a9f776c1-f192-5c86-8d9b-8cdd280f82db/scratchpad/fa36/card.svg",
